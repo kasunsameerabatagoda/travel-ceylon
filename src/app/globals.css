@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ocean: #0e4d54;
+  --color-ocean-dark: #09363b;
+  --color-ocean-light: #166c75;
+  --color-cinnamon: #c86d3b;
+  --color-cinnamon-dark: #a85629;
+  --color-tea: #2d6a4f;
+  --color-tea-light: #e7f3ec;
+  --color-sand: #fbf8f3;
+  --color-sand-deep: #f2ebe0;
+  --color-border-warm: #e4dacb;
+  --color-ink: #1a2426;
+  --color-ink-muted: #516063;
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--color-sand);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Visible accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-cinnamon);
+  outline-offset: 2px;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  background: var(--color-ocean);
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: top 150ms ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Smooth details accordion */
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* Subtle editorial card hover */
+.travel-card {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.travel-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px -20px rgba(14, 77, 84, 0.22);
+  border-color: #d2c4ae;
+}
