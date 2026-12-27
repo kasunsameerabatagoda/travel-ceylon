@@ -11,7 +11,7 @@ const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 days
 
 // Safe dev-only defaults so local verification works immediately without manual setup.
 // In NODE_ENV=production, explicit env vars MUST be set.
-const DEV_FALLBACK_EMAIL = "admin@serendibtrails.lk";
+const DEV_FALLBACK_EMAIL = "kasunsameera39@gmail.com";
 const DEV_FALLBACK_PASSWORD = "SerendibAdmin!2026";
 const DEV_FALLBACK_SECRET = "dev-only-serendib-trails-local-secret-change-in-prod";
 

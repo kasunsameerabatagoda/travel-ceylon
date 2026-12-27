@@ -47,7 +47,7 @@ export const DESTINATIONS: Destination[] = [
       "Approx. 4 hours by private vehicle from Bandaranaike International Airport (CMB) or Colombo.",
     localTips:
       "Start the climb before 7:00 AM to beat the midday sun and enjoy clear views across the canopy.",
-    seoTitle: "Sigiriya Travel Guide & Private Tours | Serendib Trails",
+    seoTitle: "Sigiriya Travel Guide & Private Tours | Travel Ceylon",
     seoDescription:
       "Plan your Sigiriya Lion Rock visit with local Sri Lanka experts. Best sunrise timing, Pidurangala hike, elephant safaris, and tailor-made Cultural Triangle packages.",
   },
@@ -72,7 +72,7 @@ export const DESTINATIONS: Destination[] = [
       "Scenic 3-hour train from Nanu Oya (Nuwara Eliya) or 5.5 hours by private car from Colombo via Hatton or Wellawaya.",
     localTips:
       "Book reserved train seats early during peak season — we can arrange tickets and have your driver meet you right at Ella station.",
-    seoTitle: "Ella Travel Guide, Nine Arch Bridge & Train Tours | Serendib Trails",
+    seoTitle: "Ella Travel Guide, Nine Arch Bridge & Train Tours | Travel Ceylon",
     seoDescription:
       "Explore Ella's Nine Arch Bridge, Little Adam's Peak, and the famous blue train ride. Custom itineraries for foreign visitors and local Sri Lankan weekend trips.",
   },
@@ -97,7 +97,7 @@ export const DESTINATIONS: Destination[] = [
       "Approx. 3 hours from Colombo or BIA Airport by private vehicle or intercity train.",
     localTips:
       "Dress modestly (shoulders and knees covered) when visiting the Temple of the Tooth and remove shoes at the entrance.",
-    seoTitle: "Kandy Tours & Temple of the Tooth Travel Guide | Serendib Trails",
+    seoTitle: "Kandy Tours & Temple of the Tooth Travel Guide | Travel Ceylon",
     seoDescription:
       "Visit Kandy Lake, the Temple of the Sacred Tooth Relic, and Peradeniya Gardens with a private chauffeur-guide. Book custom Kandy day tours or multi-day packages.",
   },
@@ -122,7 +122,7 @@ export const DESTINATIONS: Destination[] = [
       "Approx. 2.5 hours from Colombo along the Southern Expressway.",
     localTips:
       "Choose ethical whale-watching operators that keep respectful viewing distances; mornings have the calmest seas.",
-    seoTitle: "Mirissa Beach Holidays & Whale Watching Tours | Serendib Trails",
+    seoTitle: "Mirissa Beach Holidays & Whale Watching Tours | Travel Ceylon",
     seoDescription:
       "Plan a sun-drenched Mirissa getaway with Coconut Tree Hill sunsets, surfing in Weligama, and ethical whale watching. USD & LKR packages available.",
   },
@@ -147,7 +147,7 @@ export const DESTINATIONS: Destination[] = [
       "Approx. 2.5 hours from Ella or 3 hours from Mirissa by private vehicle.",
     localTips:
       "Block 1 closes annually in September for wildlife rest — during that window we guide guests into nearby Lunugamvehera or Udawalawe.",
-    seoTitle: "Yala Safari Tours & Leopard Watching Packages | Serendib Trails",
+    seoTitle: "Yala Safari Tours & Leopard Watching Packages | Travel Ceylon",
     seoDescription:
       "Book ethical Yala National Park 4×4 jeep safaris with experienced tracker-guides. Combine with Ella, Mirissa, or stay in boutique safari camps.",
   },
@@ -172,7 +172,7 @@ export const DESTINATIONS: Destination[] = [
       "Only 2 hours from Colombo via the Southern Expressway.",
     localTips:
       "Stay inside the fort walls for quiet early mornings before day-tripper buses arrive, then watch sunset from Flag Rock Bastion.",
-    seoTitle: "Galle Fort Tours & Southern Coast Trips | Serendib Trails",
+    seoTitle: "Galle Fort Tours & Southern Coast Trips | Travel Ceylon",
     seoDescription:
       "Discover UNESCO Galle Fort, boutique stays, coastal drives, and nearby Unawatuna beaches. Ideal for day trips from Colombo or southern coastal itineraries.",
   },
@@ -197,7 +197,7 @@ export const DESTINATIONS: Destination[] = [
       "Approx. 2.5 hours uphill from Kandy or 4.5 hours from Colombo.",
     localTips:
       "Pack a light jacket or sweater — evening temperatures often dip to 10–14°C, especially between December and February.",
-    seoTitle: "Nuwara Eliya Tea Country Tours & Weekend Trips | Serendib Trails",
+    seoTitle: "Nuwara Eliya Tea Country Tours & Weekend Trips | Travel Ceylon",
     seoDescription:
       "Tour Nuwara Eliya's emerald tea estates, Horton Plains, and Gregory Lake. Popular hill-country escape for both international travelers and local families.",
   },
@@ -222,7 +222,7 @@ export const DESTINATIONS: Destination[] = [
       "Approx. 5.5 hours by private vehicle from Colombo, or 2.5 hours from Sigiriya.",
     localTips:
       "Pair Trincomalee with Sigiriya and Polonnaruwa for the ultimate summer dry-zone Sri Lanka itinerary.",
-    seoTitle: "Trincomalee & Nilaveli Beach Packages | Serendib Trails",
+    seoTitle: "Trincomalee & Nilaveli Beach Packages | Travel Ceylon",
     seoDescription:
       "Enjoy calm summer beaches, Pigeon Island snorkeling, and Koneswaram Temple in Trincomalee. Custom east-coast packages with USD & LKR rates.",
   },

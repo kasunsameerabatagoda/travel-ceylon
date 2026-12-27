@@ -6,7 +6,7 @@ import { Loader2, Lock } from "lucide-react";
 
 export function AdminLoginForm({ showDevHint }: { showDevHint: boolean }) {
   const router = useRouter();
-  const [email, setEmail] = useState(showDevHint ? "admin@serendibtrails.lk" : "");
+  const [email, setEmail] = useState(showDevHint ? "kasunsameera39@gmail.com" : "");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
@@ -53,7 +53,7 @@ export function AdminLoginForm({ showDevHint }: { showDevHint: boolean }) {
 
       {showDevHint && (
         <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs text-amber-900">
-          <strong>Local dev default:</strong> <code>admin@serendibtrails.lk</code> /{" "}
+          <strong>Local dev default:</strong> <code>kasunsameera39@gmail.com</code> /{" "}
           <code>SerendibAdmin!2026</code> (override via <code>.env.local</code> in production)
         </div>
       )}

@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         url: "/images/hero-sigiriya.jpg",
         width: 1200,
         height: 675,
-        alt: "Sigiriya Lion Rock sunrise in Sri Lanka — Serendib Trails",
+        alt: "Sigiriya Lion Rock sunrise in Sri Lanka — Travel Ceylon",
       },
     ],
   },

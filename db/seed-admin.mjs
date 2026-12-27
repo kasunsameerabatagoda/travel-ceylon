@@ -11,6 +11,6 @@ const derived = scryptSync(password, salt, 64).toString("hex");
 const sessionSecret = randomBytes(32).toString("hex");
 
 console.log("\nAdd these values to your .env.local or Vercel Environment Variables:\n");
-console.log(`ADMIN_EMAIL=admin@serendibtrails.lk`);
+console.log(`ADMIN_EMAIL=kasunsameera39@gmail.com`);
 console.log(`ADMIN_PASSWORD_HASH=${salt}:${derived}`);
 console.log(`SESSION_SECRET=${sessionSecret}\n`);

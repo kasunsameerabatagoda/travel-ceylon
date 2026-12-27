@@ -207,7 +207,7 @@ export function InquiryForm({
           Ayubowan, {submitted.fullName.split(" ")[0]}!
         </h2>
         <p className="mt-2 text-sm text-ink-muted sm:text-base">
-          Your Sri Lanka travel inquiry has been received. Our Colombo team will reply via{" "}
+          Your Sri Lanka travel inquiry has been received. Our Travel Ceylon team will reply via{" "}
           <strong className="capitalize text-ink">{submitted.preferredContact}</strong> within 2 hours during business hours.
         </p>
 

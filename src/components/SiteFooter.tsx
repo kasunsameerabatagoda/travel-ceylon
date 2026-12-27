@@ -67,7 +67,7 @@ export function SiteFooter() {
 
         <div>
           <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-amber-200/90">
-            Colombo Desk
+            Contact Desk
           </h2>
           <ul className="mt-4 space-y-3 text-sm text-white/80">
             <li className="flex items-start gap-2.5">

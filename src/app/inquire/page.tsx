@@ -52,7 +52,7 @@ export default async function InquirePage({
               Prefer Instant Chat?
             </h2>
             <p className="mt-2 text-sm text-white/80">
-              Speak directly with our Colombo travel desk on WhatsApp or phone for quick availability checks.
+              Speak directly with our Travel Ceylon team in Kiribathgoda on WhatsApp or phone for quick availability checks.
             </p>
             <a
               href={waHref}

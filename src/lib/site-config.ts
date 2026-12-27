@@ -1,20 +1,20 @@
 export const siteConfig = {
-  brandName: "Serendib Trails",
+  brandName: "Travel Ceylon",
   tagline: "Private Sri Lanka Tours & Tailor-Made Island Journeys",
   shortDescription:
     "Discover Sri Lanka with trusted local experts. Custom tours, chauffeur-guided trips, wildlife safaris, beach escapes, and weekend getaways for foreign & local travelers.",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://serendibtrails.lk",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://travelceylon.lk",
   contact: {
-    phoneDisplay: "+94 77 123 4567",
-    phoneHref: "+94771234567",
-    whatsappNumber: "94771234567",
-    email: "hello@serendibtrails.lk",
-    address: "No. 42 Galle Road, Colombo 03, Sri Lanka",
+    phoneDisplay: "+94 76 627 6096",
+    phoneHref: "+94766276096",
+    whatsappNumber: "94766276096",
+    email: "kasunsameera39@gmail.com",
+    address: "No. 25, Housing Scheme, Madonna, Kiribathgoda, Sri Lanka",
     hours: "Daily 8:00 AM – 9:00 PM (IST / UTC+5:30)",
   },
   social: {
-    instagram: "https://instagram.com/serendibtrails",
-    facebook: "https://facebook.com/serendibtrails",
+    instagram: "https://instagram.com/travelceylonlk",
+    facebook: "https://facebook.com/travelceylonlk",
     tripadvisor: "https://tripadvisor.com",
   },
   currency: {

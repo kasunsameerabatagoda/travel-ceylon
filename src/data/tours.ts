@@ -149,7 +149,7 @@ export const TOURS: Tour[] = [
       { day: 6, title: "Ella Highlights", description: "Nine Arch Bridge and Little Adam's Peak hike." },
       { day: 7, title: "Return to Colombo / Airport", description: "Scenic highland descent and departure transfer." },
     ],
-    seoTitle: "7-Day Sri Lanka Cultural Triangle & Hill Country Tour | Serendib Trails",
+    seoTitle: "7-Day Sri Lanka Cultural Triangle & Hill Country Tour | Travel Ceylon",
     seoDescription:
       "Discover Sigiriya, Kandy, Nuwara Eliya & Ella in 7 seamless days with a private Sri Lankan driver-guide. Customize hotels, dates, and budget online.",
   },
@@ -193,7 +193,7 @@ export const TOURS: Tour[] = [
       { day: 3, title: "Scenic Train → Ella", description: "Board the iconic blue train to Ella, sunset walk to Little Adam's Peak." },
       { day: 4, title: "Nine Arch Bridge → Return", description: "Morning photo walk at the bridge and comfortable drive back." },
     ],
-    seoTitle: "4-Day Ella & Nuwara Eliya Train Tour Package | Serendib Trails",
+    seoTitle: "4-Day Ella & Nuwara Eliya Train Tour Package | Travel Ceylon",
     seoDescription:
       "Short on time? Experience Kandy, Nuwara Eliya tea estates, and the Ella blue train in 4 days. Affordable USD & LKR rates for local and foreign travelers.",
   },
@@ -238,7 +238,7 @@ export const TOURS: Tour[] = [
       { day: 4, title: "Dawn Yala Leopard Safari", description: "Early-morning 4×4 safari with packed breakfast, relaxed afternoon by the pool." },
       { day: 5, title: "Return to Colombo / BIA", description: "Comfortable transfer back with optional coastal stop." },
     ],
-    seoTitle: "5-Day Yala Safari & Mirissa Beach Tour | Serendib Trails",
+    seoTitle: "5-Day Yala Safari & Mirissa Beach Tour | Travel Ceylon",
     seoDescription:
       "Combine thrilling leopard spotting in Yala National Park with sunny Mirissa beaches and Galle Fort in 5 tailored days. Request a quote in USD or LKR.",
   },
@@ -287,7 +287,7 @@ export const TOURS: Tour[] = [
       { day: 7, title: "Mirissa Leisure Day", description: "Optional spa massage, beach walk, or yacht sunset cruise." },
       { day: 8, title: "Departure Transfer", description: "Private transfer back to Colombo or BIA airport." },
     ],
-    seoTitle: "Sri Lanka Honeymoon Package — 8 Days Boutique Villas | Serendib Trails",
+    seoTitle: "Sri Lanka Honeymoon Package — 8 Days Boutique Villas | Travel Ceylon",
     seoDescription:
       "Plan a dream Sri Lanka honeymoon with boutique tea bungalows, scenic train rides, Galle Fort, and private Mirissa beach villas. Custom quotes for couples.",
   },
@@ -334,7 +334,7 @@ export const TOURS: Tour[] = [
       { day: 6, title: "Optional Whale Watching & Relaxation", description: "Morning whale cruise or quiet spa afternoon." },
       { day: 7, title: "Return to Colombo / Airport", description: "Direct transfer back to your departure point." },
     ],
-    seoTitle: "Trincomalee & Sigiriya 7-Day Summer Tour | Serendib Trails",
+    seoTitle: "Trincomalee & Sigiriya 7-Day Summer Tour | Travel Ceylon",
     seoDescription:
       "The best May to September Sri Lanka holiday: combine Sigiriya, elephant safaris, and Trincomalee's turquoise Nilaveli beach with Pigeon Island snorkeling.",
   },
@@ -377,7 +377,7 @@ export const TOURS: Tour[] = [
       { day: 2, title: "Tea Estate, Victoria Park & Hakgala", description: "Full relaxed day enjoying cool weather, strawberry farms, and mountain viewpoints." },
       { day: 3, title: "Ambewela Farm → Return Home", description: "Morning visit to Ambewela before a relaxed drive back to Colombo." },
     ],
-    seoTitle: "Nuwara Eliya 3-Day Weekend Family Package (LKR) | Serendib Trails",
+    seoTitle: "Nuwara Eliya 3-Day Weekend Family Package (LKR) | Travel Ceylon",
     seoDescription:
       "Affordable Nuwara Eliya family weekend package in LKR with private car/van, driver, fuel, and bungalow booking help. Book via WhatsApp or quick inquiry.",
   },
@@ -419,7 +419,7 @@ export const TOURS: Tour[] = [
       { day: 1, title: "Colombo → Galle Fort → Unawatuna", description: "Morning expressway drive, fort cafés, beach swim, and sunset rampart walk." },
       { day: 2, title: "Mirissa → Coconut Tree Hill → Return", description: "Relaxed coastal morning, lunch by the bay, and smooth return to Colombo." },
     ],
-    seoTitle: "Galle & Mirissa 2-Day Down South Weekend Trip (LKR) | Serendib Trails",
+    seoTitle: "Galle & Mirissa 2-Day Down South Weekend Trip (LKR) | Travel Ceylon",
     seoDescription:
       "Book a stress-free Down South Sri Lanka weekend getaway with private car, driver, tolls, and curated Galle & Mirissa stops at affordable LKR rates.",
   },

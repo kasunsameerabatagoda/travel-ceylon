@@ -12,7 +12,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "How quickly will I receive a response and custom quote?",
     answer:
-      "Our Colombo-based travel team replies within 2 hours during business hours (8:00 AM – 9:00 PM IST) via your preferred channel — WhatsApp, Email, or Phone — with a tailored itinerary and itemized quote.",
+      "Our Kiribathgoda-based travel team replies within 2 hours during business hours (8:00 AM – 9:00 PM IST) via your preferred channel — WhatsApp, Email, or Phone — with a tailored itinerary and itemized quote.",
   },
   {
     question: "Do I need to pay online when submitting an inquiry?",
@@ -27,7 +27,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can you customize the itinerary and reserve the Kandy-to-Ella train tickets?",
     answer:
-      "Absolutely. Every tour on Serendib Trails can be adjusted for extra nights, honeymoon surprises, child seats, dietary preferences, or boutique hotel upgrades. We also help arrange popular hill-country train seats when requested early.",
+      "Absolutely. Every tour on Travel Ceylon can be adjusted for extra nights, honeymoon surprises, child seats, dietary preferences, or boutique hotel upgrades. We also help arrange popular hill-country train seats when requested early.",
   },
   {
     question: "When is the best time of year to visit Sri Lanka?",

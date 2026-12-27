@@ -101,7 +101,7 @@ export async function GET(request: Request) {
     status: 200,
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": `attachment; filename="serendib-inquiries-${dateTag}.csv"`,
+      "Content-Disposition": `attachment; filename="travel-ceylon-inquiries-${dateTag}.csv"`,
       "Cache-Control": "no-store",
     },
   });

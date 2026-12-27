@@ -61,8 +61,8 @@ export default function HomePage() {
     image: `${siteConfig.siteUrl}/images/hero-sigiriya.jpg`,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "No. 42 Galle Road",
-      addressLocality: "Colombo 03",
+      streetAddress: "No. 25, Housing Scheme, Madonna",
+      addressLocality: "Kiribathgoda",
       addressCountry: "LK",
     },
     areaServed: "Sri Lanka",
@@ -341,7 +341,7 @@ export default function HomePage() {
                 step: "02",
                 icon: MessageCircle,
                 title: "Get a Tailored Quote",
-                desc: "Our Colombo travel specialist replies via WhatsApp, Email, or Phone with a personalized plan and transparent USD/LKR price.",
+                desc: "Our Sri Lanka travel specialist replies via WhatsApp, Email, or Phone with a personalized plan and transparent USD/LKR price.",
               },
               {
                 step: "03",
